@@ -4,7 +4,7 @@
 
 Course project for **Deep Learning in Cybersecurity (DLC)**, Astana IT University, 3rd year, trimester 2026–2027.
 Talpyn Makhatbek, Ayaulym Abilgazy, Sayat Abdirayim, Tursynbek Aitzhan 
-DLC52-EN-P58
+(DLC52-EN-P58)
 
 ## Goal
 
