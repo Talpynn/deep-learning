@@ -3,6 +3,7 @@
 **Creation of a machine learning-based alert triage module to reduce false positives in a Wazuh-based SOC**
 
 Course project for **Deep Learning in Cybersecurity (DLC)**, Astana IT University, 3rd year, trimester 2026–2027.
+
 Talpyn Makhatbek, Ayaulym Abilgazy, Sayat Abdirayim, Tursynbek Aitzhan 
 (DLC52-EN-P58)
 
